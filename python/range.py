@@ -1,0 +1,6 @@
+
+
+# range( "start" , "stope" , "step")
+
+
+
